@@ -21,8 +21,8 @@ To write a Java program to Count how many times a number appears in an array rec
 Program to to count the number of digits in an integer
 Developed by: P PARTHIBAN
 RegisterNumber:  212223230145
-*/
-
+```
+```java
 import java.util.Scanner;
 
 public class CountOccurrences {
